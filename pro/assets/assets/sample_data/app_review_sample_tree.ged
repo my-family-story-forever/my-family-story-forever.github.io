@@ -1,0 +1,160 @@
+0 HEAD
+1 GEDC
+2 VERS 5.5.1
+0 @I1@ INDI
+1 NAME Walter /Hendricks/
+1 SEX M
+1 BIRT
+2 DATE 12 MAR 1922
+2 PLAC Lyttelton, New Zealand
+1 DEAT
+2 DATE 4 JUL 1998
+2 PLAC Christchurch, New Zealand
+1 NOTE This whole tree is a fictional sample bundled with the app, so
+2 CONT an App Store reviewer has something real to look at -- none of
+2 CONT these people exist.
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Edith /Fairweather/
+1 SEX F
+1 BIRT
+2 DATE ABT 1925
+2 PLAC Akaroa, New Zealand
+1 DEAT
+2 DATE 1999
+2 PLAC Christchurch, New Zealand
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Rosalind /Hendricks/
+1 SEX F
+1 BIRT
+2 DATE 3 SEP 1949
+2 PLAC Christchurch, New Zealand
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Desmond /Hendricks/
+1 SEX M
+1 BIRT
+2 DATE 14 NOV 1952
+2 PLAC Christchurch, New Zealand
+1 FAMC @F1@
+1 FAMS @F3@
+0 @I5@ INDI
+1 NAME Albert /Mullane/
+1 SEX M
+1 BIRT
+2 DATE ABT 1947
+2 PLAC Dunedin, New Zealand
+1 DEAT
+2 DATE 2015
+2 PLAC Nelson, New Zealand
+1 FAMS @F2@
+0 @I6@ INDI
+1 NAME Noeline /Carter/
+1 SEX F
+1 BIRT
+2 DATE ABT 1954
+2 PLAC Timaru, New Zealand
+1 FAMS @F3@
+0 @I7@ INDI
+1 NAME Fiona /Mullane/
+1 SEX F
+1 BIRT
+2 DATE 22 JUN 1973
+2 PLAC Nelson, New Zealand
+1 FAMC @F2@
+1 FAMS @F4@
+0 @I8@ INDI
+1 NAME Patrick /Mullane/
+1 SEX M
+1 BIRT
+2 DATE 8 JAN 1976
+2 PLAC Nelson, New Zealand
+1 FAMC @F2@
+1 FAMS @F5@
+0 @I9@ INDI
+1 NAME Craig /Hendricks/
+1 SEX M
+1 BIRT
+2 DATE 5 AUG 1980
+2 PLAC Timaru, New Zealand
+1 FAMC @F3@
+0 @I10@ INDI
+1 NAME Tomasz /Kowalczyk/
+1 SEX M
+1 BIRT
+2 DATE ABT 1970
+2 PLAC Wellington, New Zealand
+1 FAMS @F4@
+0 @I11@ INDI
+1 NAME Grace /Okafor/
+1 SEX F
+1 BIRT
+2 DATE ABT 1978
+2 PLAC Auckland, New Zealand
+1 FAMS @F5@
+0 @I12@ INDI
+1 NAME Harriet /Kowalczyk/
+1 SEX F
+1 BIRT
+2 DATE 15 MAY 1999
+2 PLAC Wellington, New Zealand
+1 FAMC @F4@
+0 @I13@ INDI
+1 NAME Oskar /Kowalczyk/
+1 SEX M
+1 BIRT
+2 DATE 2 FEB 2002
+2 PLAC Wellington, New Zealand
+1 FAMC @F4@
+1 NOTE Grew up obsessed with his great-great-grandfather Walter's old
+2 CONT fishing stories, and still keeps Walter's battered tackle box on
+2 CONT a shelf by the front door.
+0 @I14@ INDI
+1 NAME Nina /Kowalczyk/
+1 SEX F
+1 BIRT
+2 DATE 19 OCT 2005
+2 PLAC Wellington, New Zealand
+1 FAMC @F4@
+2 PEDI ADOPTED
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 CHIL @I4@
+1 MARR
+2 DATE 18 OCT 1947
+2 PLAC Christchurch, New Zealand
+0 @F2@ FAM
+1 HUSB @I5@
+1 WIFE @I3@
+1 CHIL @I7@
+1 CHIL @I8@
+1 MARR
+2 DATE 1971
+2 PLAC Nelson, New Zealand
+0 @F3@ FAM
+1 HUSB @I4@
+1 WIFE @I6@
+1 CHIL @I9@
+1 MARR
+2 DATE 1978
+2 PLAC Timaru, New Zealand
+0 @F4@ FAM
+1 HUSB @I10@
+1 WIFE @I7@
+1 CHIL @I12@
+1 CHIL @I13@
+1 CHIL @I14@
+1 MARR
+2 DATE 1998
+2 PLAC Wellington, New Zealand
+0 @F5@ FAM
+1 HUSB @I8@
+1 WIFE @I11@
+1 MARR
+2 DATE 2004
+2 PLAC Auckland, New Zealand
+0 TRLR
