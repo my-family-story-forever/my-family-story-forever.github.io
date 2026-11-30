@@ -133393,7 +133393,7 @@ $S:11}
 A.aN0.prototype={
 $1(a){var s=this,r=null,q=A.aM(20),p=s.a.gaq(),o=s.b.gaq(),n=s.c.e,m=s.d?" They share a surname, so married is likely right, but ":" "
 m=A.v(p+" and "+o+" are both now recorded as "+n+"'s parents."+m+"were they married, partnered, or not together?",r,r,r,r,r,r)
-return A.d0(A.b([A.bY(!1,B.bn7,r,r,!0,r,r,new A.aMW(a),r,r),A.qB(B.bmL,new A.aMX(a)),A.bN(B.bm9,new A.aMY(a),r)],t.p),m,new A.bw(q,B.P),B.boP)},
+return A.d0(A.b([A.bY(!1,B.bn6,r,r,!0,r,r,new A.aMW(a),r,r),A.qB(B.bmL,new A.aMX(a)),A.bN(B.bm9,new A.aMY(a),r)],t.p),m,new A.bw(q,B.P),B.boP)},
 $S:9}
 A.aMW.prototype={
 $0(){return A.S(this.a,!1).bM()},
@@ -133860,7 +133860,7 @@ case 1:return A.o(q,r)}})
 return A.p($async$Ha,r)},
 F(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=A.bl(a,!1,t.D),e=A.B(t.N,t.E)
 for(s=f.bT(),r=s.length,q=0;q<s.length;s.length===r||(0,A.l)(s),++q){p=s[q]
-e.l(0,p.d,p)}s=A.cS(g,g,B.bn1)
+e.l(0,p.d,p)}s=A.cS(g,g,B.bn0)
 r=h.z
 o=A.w(a).ok.z
 o=A.v("A beloved family friend, godparent, or mentor -- someone who mattered, without needing a place in the formal family tree.",g,g,g,o==null?g:o.am(B.K),g,g)
@@ -136770,7 +136770,7 @@ F(a){var s,r,q,p,o,n,m,l=this,k=null,j=A.bl(a,!1,t.D),i=A.I(l.a.c.a,t.E)
 B.h.bZ(i,new A.aXx())
 if(l.f.length===0)s=i
 else{r=A.V(i).i("a6<1>")
-s=A.I(new A.a6(i,new A.aXy(l),r),r.i("j.E"))}r=A.cS(k,k,B.bn6)
+s=A.I(new A.a6(i,new A.aXy(l),r),r.i("j.E"))}r=A.cS(k,k,B.bn5)
 q=l.grh()
 p=q.a
 o=i.length
@@ -138718,7 +138718,7 @@ if(k==null)k=n.d=l.fa()
 s=n.y
 r=s?B.wB:B.tU
 q=t.p
-r=A.cS(A.b([A.cr(m,m,m,m,r,m,m,m,s||k==null?m:new A.b2J(n,k,l),m,m,m,m,"Export as PDF")],q),m,B.bmY)
+r=A.cS(A.b([A.cr(m,m,m,m,r,m,m,m,s||k==null?m:new A.b2J(n,k,l),m,m,m,m,"Export as PDF")],q),m,B.bmX)
 p=n.e
 p=A.jM(B.cl,A.b([A.ij(m,m,B.boW,m,new A.b2K(n),p===B.ql,m),A.ij(m,m,B.T2,m,new A.b2L(n),p===B.Uk,m)],q),B.cP,8,8)
 o=A.aM(12)
@@ -138738,7 +138738,7 @@ $1(a){return new A.re(new A.b2F(this.a),null)},
 $S:155}
 A.b2F.prototype={
 $2(a,b){var s=null,r=A.aM(20),q=this.a,p=t.p
-q=A.aP(A.b([A.iB(B.R,new A.b2z(q,b),B.bo9,B.boy,q.f),A.iB(B.R,new A.b2A(q,b),B.bmW,B.bmK,q.r),A.iB(B.R,new A.b2B(q,b),B.bn3,B.T2,q.w),A.iB(B.R,new A.b2C(q,b),B.bmp,B.bmg,q.x)],p),B.Y,B.D,B.aL)
+q=A.aP(A.b([A.iB(B.R,new A.b2z(q,b),B.bo9,B.boy,q.f),A.iB(B.R,new A.b2A(q,b),B.bmW,B.bmK,q.r),A.iB(B.R,new A.b2B(q,b),B.bn2,B.T2,q.w),A.iB(B.R,new A.b2C(q,b),B.bmp,B.bmg,q.x)],p),B.Y,B.D,B.aL)
 return A.d0(A.b([A.bY(!1,B.bk,s,s,!0,s,s,new A.b2D(a),s,s),A.bN(B.boF,new A.b2E(a),s)],p),q,new A.bw(r,B.P),B.bos)},
 $S:304}
 A.b2z.prototype={
@@ -138875,7 +138875,7 @@ r=s.length===0?h:new A.a6(h,new A.b30(s),A.V(h).i("a6<1>"))
 r=J.rV(r,new A.b31(l,j))
 q=A.I(r,r.$ti.i("j.E"))
 r=t.p
-p=A.cS(A.b([A.cr(k,k,k,k,B.B6,k,k,k,new A.b32(a),k,k,k,k,"Add someone who mattered"),A.cr(k,k,k,k,B.a2E,k,k,k,new A.b33(a),k,k,k,k,"Add family member")],r),k,B.bn_)
+p=A.cS(A.b([A.cr(k,k,k,k,B.B6,k,k,k,new A.b32(a),k,k,k,k,"Add someone who mattered"),A.cr(k,k,k,k,B.a2E,k,k,k,new A.b33(a),k,k,k,k,"Add family member")],r),k,B.bmZ)
 o=A.b([],r)
 if(h.length!==0)o.push(new A.aF(B.a0s,A.hs(k,B.bq,!1,k,!0,B.a1,k,A.hR(),l.d,k,k,k,k,k,2,A.m4(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,"Search by name\u2026",k,k,k,k,k,k,k,k,k,!0,!0,!1,k,B.iD,k,k,k,k,k,k,l.f.length===0?k:A.cr(k,k,k,k,B.Bd,k,k,k,new A.b34(l),k,k,k,k,k),k,k,k,k,k),B.aC,!0,k,!0,k,!1,k,B.bF,k,k,k,k,k,k,k,k,k,1,k,k,!1,"\u2022",k,new A.b35(l),k,k,k,!1,k,k,!1,k,!0,k,B.bX,k,k,k,k,k,k,k,k,k,k,k,k,!0,B.aS,k,B.aF,k,k,k,k),k))
 if(h.length!==0&&i!=null){n=l.r
@@ -139437,7 +139437,7 @@ j.push(new A.az(1/0,a9,A.dm(B.a3M,A.v("Add a relative of "+b2.e,a9,a9,a9,a9,a9,a
 j.push(B.a9)
 j.push(new A.az(1/0,a9,A.dm(B.B6,A.v("Add a marriage or partner for "+b2.e,a9,a9,a9,a9,a9,a9),new A.b4A(a8,b4,b2),a9),a9))
 j.push(B.a9)
-j.push(new A.az(1/0,a9,A.dm(B.a2J,B.bn5,new A.b4B(a8,b1),a9),a9))
+j.push(new A.az(1/0,a9,A.dm(B.a2J,B.bn4,new A.b4B(a8,b1),a9),a9))
 j.push(B.a9)
 j.push(new A.az(1/0,a9,A.dm(B.a3O,B.bnF,new A.b4C(a8,b4,b2),a9),a9))
 j.push(B.a9)
@@ -139596,7 +139596,7 @@ A.b4G.prototype={
 $0(){return this.a.J6(this.b)},
 $S:0}
 A.b4I.prototype={
-$1(a){var s,r,q,p,o=null,n=this.b,m=t.H,l=A.z1(B.a5J,new A.b4f(a,n),o,m),k=A.z1(B.a5E,new A.b4g(a,n),o,m)
+$1(a){var s,r,q,p,o=null,n=this.b,m=t.H,l=A.z1(B.a5I,new A.b4f(a,n),o,m),k=A.z1(B.a5E,new A.b4g(a,n),o,m)
 n=A.z1(B.a5F,new A.b4h(a,n),o,m)
 s=this.a
 r=this.c
@@ -140068,7 +140068,7 @@ case 2:s=5
 return A.e(q.LM(b.d),$async$CG)
 case 5:case 3:return A.o(null,r)}})
 return A.p($async$CG,r)},
-F(a){var s,r,q,p,o,n,m,l=null,k=A.bl(a,!0,t.D),j=k.Op(),i=A.cS(l,l,B.bmu),h=A.b([A.eh(A.iB(l,new A.aBG(k),B.bmQ,B.bn4,k.gMD()),l,l,l),B.ao],t.p),g=j.length
+F(a){var s,r,q,p,o,n,m,l=null,k=A.bl(a,!0,t.D),j=k.Op(),i=A.cS(l,l,B.bmu),h=A.b([A.eh(A.iB(l,new A.aBG(k),B.bmQ,B.bn3,k.gMD()),l,l,l),B.ao],t.p),g=j.length
 if(g===0)h.push(new A.aF(B.a05,A.v("No pets added yet \u2014 tap below to add the first one.",l,l,l,A.w(a).ok.z,l,l),l))
 else for(s=t.s,r=0;r<j.length;j.length===g||(0,A.l)(j),++r){q=j[r]
 if(J.hU(q.Q)){p=A.fJ(J.B6(q.Q))
@@ -141046,7 +141046,7 @@ break}A.S(a,!1).qI(A.aK(new A.aHF(),null,t.z),new A.aHG())
 case 1:return A.o(q,r)}})
 return A.p($async$Bw,r)},
 F(a){var s=null,r=A.bl(a,!0,t.D),q=A.cS(s,s,B.bo6),p=A.eh(A.eB(!1,s,s,s,!0,s,s,s,!0,s,B.a3p,s,s,s,s,s,!1,s,s,s,s,s,A.v(A.iI(r.O5())+" on this device \u2014 everything here stays local, nothing is uploaded automatically.",s,s,s,s,s,s),s,B.bma,s,s,s),s,s,s),o=B.K.fG(0.04)
-return A.cH(q,A.ct(!0,A.bo(new A.bv(B.lP,A.qv(A.b([B.bus,B.Ya,B.ao,B.buu,p,B.ao,B.but,A.eh(A.eB(!1,s,s,s,!0,s,s,s,!0,s,B.a2U,s,s,s,s,new A.aHH(this,a,r),!1,s,s,s,s,s,B.bn2,s,B.boI,s,s,s),s,o,s)],t.p),s,B.aq,s,!1),s),s,s),B.R,!0),s)}}
+return A.cH(q,A.ct(!0,A.bo(new A.bv(B.lP,A.qv(A.b([B.bus,B.Ya,B.ao,B.buu,p,B.ao,B.but,A.eh(A.eB(!1,s,s,s,!0,s,s,s,!0,s,B.a2U,s,s,s,s,new A.aHH(this,a,r),!1,s,s,s,s,s,B.bn1,s,B.boI,s,s,s),s,o,s)],t.p),s,B.aq,s,!1),s),s,s),B.R,!0),s)}}
 A.aHE.prototype={
 $1(a){var s=null,r=A.aM(20)
 return A.d0(A.b([A.bY(!1,B.bk,s,s,!0,s,s,new A.aHC(a),s,s),A.bN(B.bnk,new A.aHD(a),A.kX(s,s,B.dk,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s))],t.p),B.boM,new A.bw(r,B.P),B.bmz)},
@@ -141071,7 +141071,7 @@ F(a){var s=null,r=A.w(a).ok.ax
 r=r==null?s:r.VB(B.K,B.aK,0.6)
 return new A.aF(B.a0y,A.v(this.c.toUpperCase(),s,s,s,r,s,s),s)}}
 A.Fh.prototype={
-F(a){var s,r,q,p,o,n,m=null,l=A.bl(a,!0,t.D),k=l.bT(),j=l.pp(),i=A.cS(m,m,B.bmZ)
+F(a){var s,r,q,p,o,n,m=null,l=A.bl(a,!0,t.D),k=l.bT(),j=l.pp(),i=A.cS(m,m,B.bmY)
 if(k.length===0){s=A.w(a).ok.z
 s=new A.aF(B.aq,A.v("Add some people to the tree to see statistics.",m,m,m,s==null?m:s.am(B.K),m,m),m)}else{s=A.bTa(k,j)
 r=A.byO(new A.a3(k,new A.aIG(),A.V(k).i("a3<1,x>")))
@@ -141926,7 +141926,7 @@ r.push(A.v("Your family history belongs to you.",o,o,o,l==null?o:l.am(B.K),B.bN,
 return new A.Is(A.cH(o,A.ct(!0,new A.d6(m,A.cO(A.dn(A.bo(new A.bv(B.c5,new A.aF(B.a0v,A.aP(r,B.Y,B.D,B.aL),o),o),o,o),m,o,B.a6),m,!0,o),o),B.R,!0),o),o)}}
 A.bd8.prototype={
 $1(a){var s=null,r=A.aM(20)
-return A.d0(A.b([A.bY(!1,B.bk,s,s,!0,s,s,new A.bd6(a),s,s),A.bN(B.bnr,new A.bd7(a),A.kX(s,s,B.dk,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s))],t.p),B.bmT,new A.bw(r,B.P),B.bn0)},
+return A.d0(A.b([A.bY(!1,B.bk,s,s,!0,s,s,new A.bd6(a),s,s),A.bN(B.bnr,new A.bd7(a),A.kX(s,s,B.dk,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s))],t.p),B.bmT,new A.bw(r,B.P),B.bn_)},
 $S:9}
 A.bd6.prototype={
 $0(){return A.S(this.a,!1).br(!1)},
@@ -155128,10 +155128,10 @@ B.Y9=new A.wh(null,null,null,null,null,null,null)
 B.AN=new A.aU(58173,"MaterialIcons",!1)
 B.a32=new A.aW(B.AN,null,null,null,null)
 B.bmy=new A.X("Version",null,null,null,null,null,null,null,null)
-B.bmX=new A.X("0.1.5 (build 10)",null,null,null,null,null,null,null,null)
-B.a5I=new A.l8(B.a32,B.bmy,B.bmX,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+B.bn7=new A.X("0.1.5 (build 11)",null,null,null,null,null,null,null,null)
+B.a5J=new A.l8(B.a32,B.bmy,B.bn7,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 B.bvA=new A.aQM(0,"elevated")
-B.Ya=new A.pO(null,null,null,B.a5I,null)
+B.Ya=new A.pO(null,null,null,B.a5J,null)
 B.Yb=new A.IV(null,null,null,null,null,null)
 B.bov=new A.X("No one matches that search.",null,null,null,null,null,null,null,null)
 B.r7=new A.lQ(B.aN,null,null,B.bov,null)
@@ -156214,7 +156214,7 @@ B.a5G=new A.l8(B.B8,B.boY,null,null,null,null,null,null,null,null,!0,null,null,!
 B.SL=new A.X("Research with AI",null,null,null,null,null,null,null,null)
 B.a5H=new A.l8(B.Bg,B.SL,null,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 B.bok=new A.X("View in family tree",null,null,null,null,null,null,null,null)
-B.a5J=new A.l8(B.Be,B.bok,null,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+B.a5I=new A.l8(B.Be,B.bok,null,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 B.hZ=new A.X("Delete",null,null,null,null,null,null,null,null)
 B.a5K=new A.l8(B.eE,B.hZ,null,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 B.cU=s([82,9,106,213,48,54,165,56,191,64,163,158,129,243,215,251,124,227,57,130,155,47,255,135,52,142,67,68,196,222,233,203,84,123,148,50,166,194,35,61,238,76,149,11,66,250,195,78,8,46,161,102,40,217,36,178,118,91,162,73,109,139,209,37,114,248,246,100,134,104,152,22,212,164,92,204,93,101,182,146,108,112,72,80,253,237,185,218,94,21,70,87,167,141,157,132,144,216,171,0,140,188,211,10,247,228,88,5,184,179,69,6,208,44,30,143,202,63,15,2,193,175,189,3,1,19,138,107,58,145,17,65,79,103,220,234,151,242,207,206,240,180,230,115,150,172,116,34,231,173,53,133,226,249,55,232,28,117,223,110,71,241,26,113,29,41,197,137,111,183,98,14,170,24,190,27,252,86,62,75,198,210,121,32,154,219,192,254,120,205,90,244,31,221,168,51,136,7,199,49,177,18,16,89,39,128,236,95,96,81,127,169,25,181,74,13,45,229,122,159,147,201,156,239,160,224,59,77,174,42,245,176,200,235,187,60,131,83,153,97,23,43,4,126,186,119,214,38,225,105,20,99,85,33,12,125],t.t)
@@ -163326,19 +163326,19 @@ B.bmU=new A.X("The alphabetical Index already at the front, repeated at the end 
 B.bmV=new A.X("Include sources",null,null,null,null,null,null,null,null)
 B.SW=new A.X("Got it",null,null,null,null,null,null,null,null)
 B.bmW=new A.X("A boxed chart page",null,null,null,null,null,null,null,null)
-B.bmY=new A.X("Pedigree & descendant report",null,null,null,null,null,null,null,null)
-B.bmZ=new A.X("Statistics report",null,null,null,null,null,null,null,null)
-B.bn_=new A.X("People",null,null,null,null,null,null,null,null)
-B.bn0=new A.X("Replace everything with this backup?",null,null,null,null,null,null,null,null)
-B.bn1=new A.X("Add someone who mattered",null,null,null,null,null,null,null,null)
+B.bmX=new A.X("Pedigree & descendant report",null,null,null,null,null,null,null,null)
+B.bmY=new A.X("Statistics report",null,null,null,null,null,null,null,null)
+B.bmZ=new A.X("People",null,null,null,null,null,null,null,null)
+B.bn_=new A.X("Replace everything with this backup?",null,null,null,null,null,null,null,null)
+B.bn0=new A.X("Add someone who mattered",null,null,null,null,null,null,null,null)
 B.SX=new A.X("Couldn't save that",null,null,null,null,null,null,null,null)
-B.bn2=new A.X("Deletes everyone and starts over. Meant for clearing out test data \u2014 there's no undo.",null,null,null,null,null,null,null,null)
-B.bn3=new A.X("Numbered narrative \u2014 children, grandchildren, and on",null,null,null,null,null,null,null,null)
+B.bn1=new A.X("Deletes everyone and starts over. Meant for clearing out test data \u2014 there's no undo.",null,null,null,null,null,null,null,null)
+B.bn2=new A.X("Numbered narrative \u2014 children, grandchildren, and on",null,null,null,null,null,null,null,null)
 B.SY=new A.X("See Basic & Pro",null,null,null,null,null,null,null,null)
-B.bn4=new A.X("Include pets in the printed Family Book",null,null,null,null,null,null,null,null)
-B.bn5=new A.X("Add more details",null,null,null,null,null,null,null,null)
-B.bn6=new A.X("Choose who to import",null,null,null,null,null,null,null,null)
-B.bn7=new A.X("Not together / skip",null,null,null,null,null,null,null,null)
+B.bn3=new A.X("Include pets in the printed Family Book",null,null,null,null,null,null,null,null)
+B.bn4=new A.X("Add more details",null,null,null,null,null,null,null,null)
+B.bn5=new A.X("Choose who to import",null,null,null,null,null,null,null,null)
+B.bn6=new A.X("Not together / skip",null,null,null,null,null,null,null,null)
 B.bn8=new A.X("Quick Capture",null,null,null,null,null,null,null,null)
 B.bn9=new A.X("Reports",null,null,null,null,null,null,null,null)
 B.bna=new A.X("Merge these two records?",null,null,null,null,null,null,null,null)
